@@ -1,0 +1,7 @@
+C:\Users\krisi\OneDrive\Документи\12th grade\ASD\bezraboten aktior\bezraboten aktior\obj\Debug\bezraboten aktior.csproj.AssemblyReference.cache
+C:\Users\krisi\OneDrive\Документи\12th grade\ASD\bezraboten aktior\bezraboten aktior\obj\Debug\bezraboten aktior.csproj.CoreCompileInputs.cache
+C:\Users\krisi\OneDrive\Документи\12th grade\ASD\bezraboten aktior\bezraboten aktior\bin\Debug\bezraboten aktior.exe.config
+C:\Users\krisi\OneDrive\Документи\12th grade\ASD\bezraboten aktior\bezraboten aktior\bin\Debug\bezraboten aktior.exe
+C:\Users\krisi\OneDrive\Документи\12th grade\ASD\bezraboten aktior\bezraboten aktior\bin\Debug\bezraboten aktior.pdb
+C:\Users\krisi\OneDrive\Документи\12th grade\ASD\bezraboten aktior\bezraboten aktior\obj\Debug\bezraboten aktior.exe
+C:\Users\krisi\OneDrive\Документи\12th grade\ASD\bezraboten aktior\bezraboten aktior\obj\Debug\bezraboten aktior.pdb
